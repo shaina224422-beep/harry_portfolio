@@ -1,0 +1,44 @@
+body{
+	background-color:gray;
+	color:black;
+	background-image: url("https://png.pngtree.com/background/20230224/original/pngtree-racing-background-abstract-stripes-with-dark-gray-black-and-white-free-picture-image_2053963.jpg");
+	background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+	
+}
+#main{
+	font-size:30px;
+    color:white;
+	 text-shadow:
+        -2px -2px 0 black,
+         2px -2px 0 black,
+        -2px  2px 0 black,
+         2px  2px 0 black;
+}
+.container {
+  background-image: url("https://th.bing.com/th/id/OIP.z1qbtn49jrVS-c-6_jS6MAHaEK?w=281&h=180&c=7&r=0&o=7&pid=1.7&rm=3");
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+  background-color:gray;
+  
+}
+
+.container div {
+  background-color:lightgray;
+  margin: 10px;
+  padding: 20px;
+  font-size: 30px;
+  
+}
+
+.body {
+	font-size:20px;
+	color:white;
+	 text-shadow:
+        -1px -1px 0 black,
+         1px -1px 0 black,
+        -1px  1px 0 black,
+         1px  1px 0 black;
+}
